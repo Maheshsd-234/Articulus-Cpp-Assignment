@@ -1,0 +1,11 @@
+# Visual Studio build output
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+*.pdb
+*.ilk
+*.tlog/
+*.suo
+*.user
+.vs/

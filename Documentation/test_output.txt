@@ -1,0 +1,47 @@
+[PASS] grid has 400 points 
+[PASS] all points start unselected 
+[PASS] toggle selects 
+[PASS] toggle again deselects 
+[PASS] out-of-range selections ignored 
+[PASS] clearSelection resets 
+[PASS] canvas<->grid round trip 
+[PASS] pick near a point 
+[PASS] click between points selects nothing 
+[PASS] click outside grid selects nothing 
+[PASS] zero-size window is safe 
+[PASS] zero radius -> empty, no crash 
+[PASS] negative radius -> empty 
+[PASS] NaN center -> empty 
+[PASS] circle far outside the grid -> empty 
+[PASS] tiny circle between 4 points -> 4 nearest points 
+[PASS] integer-centered r=5 circle has 28 points (got 28)
+[PASS] inner <= outer 
+[PASS] 20000 random circles: non-empty, inner<=outer, every point within 0.5 spacing (20000 circles, worst radial error 0.500 grid units, 4..52 points)
+[PASS] 20000 random circles: result is one 8-connected ring (no gaps) 
+[PASS] 20000 random circles partly/fully off-grid: all indices stay in range 
+[PASS] grid-centered circle gives a mirror-symmetric result 
+[PASS] 0 points -> too few 
+[PASS] 1 point -> too few 
+[PASS] 2 points -> too few 
+[PASS] repeated points (only 2 distinct) -> too few 
+[PASS] 3 collinear (diagonal) -> collinear 
+[PASS] 20 collinear (row) -> collinear 
+[PASS] 4 collinear (slope 1/3) -> collinear 
+[PASS] nearly collinear but valid -> big circle accepted 
+[PASS] exact points on arcs of 0.6..6.28 rad recovered (2000/2000 exact; worst rel. center err 5.7e-14, radius err 5.3e-14)
+[PASS] geometric refinement improves on algebraic fit for noisy arcs (refined closer to truth in 170 of 300 trials)
+[PASS] fit of rasterized circle points recovers the original circle (center 9.153,10.088 r=6.185 rms=0.230 iters=4)
+[PASS] NaN input rejected safely 
+[PASS] 4 points -> too few for an ellipse 
+[PASS] collinear points -> rejected 
+[PASS] horizontal ellipse (c=10.0000,9.0000 a=6.0000 b=3.0000 rot=0.0000)
+[PASS] vertical ellipse (c=9.0000,10.0000 a=7.0000 b=2.0000 rot=0.0000)
+[PASS] rotated ellipse (30 deg) (c=10.0000,10.0000 a=7.0000 b=3.0000 rot=0.5236)
+[PASS] rotated ellipse (-60 deg) (c=8.0000,11.0000 a=6.0000 b=2.5000 rot=2.0944)
+[PASS] nearly circular ellipse (c=10.0000,10.0000 a=5.0000 b=4.8000 rot=0.7000)
+[PASS] exactly 5 points (c=10.0000,10.0000 a=6.0000 b=3.0000 rot=0.4000)
+[PASS] points on a circle -> equal axes 
+[PASS] 3000 random partial-arc point sets: finite ellipse or clean rejection 
+[PASS] 8 grid points around an ellipse (c=10.000,9.000 a=6.009 b=4.008 rot=0.000)
+
+45 checks, 0 failed
